@@ -39,7 +39,7 @@ Framework Flow:
 
 **📅 Sprint Alpha – 1**
 
-Submission: 20/02/2026 (23:59)
+Submission: 22/02/2026 (23:59)
 Presentation: 25/02/2026
 
 Deliverables
